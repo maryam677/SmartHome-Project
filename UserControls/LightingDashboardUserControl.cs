@@ -34,6 +34,7 @@ namespace WinFormsApp2.UserControls
             AppData.DataChanged += OnDataChanged;
 
             visualizationPanel.StartListening();
+            dbSection.InitializeDatabaseAndLoad();
 
             UpdateClock();
             timerClock.Start();

@@ -54,6 +54,7 @@
             quickActions = new QuickActionsUserControl();
             systemOverview = new SystemOverviewUserControl();
             timerClock = new System.Windows.Forms.Timer(components);
+            dbSection = new WinFormsApp2.UserControls.LightingDatabaseSectionControl();
             pnlTitleIcon.SuspendLayout();
             pnlSystemOnline.SuspendLayout();
             pnlTime.SuspendLayout();
@@ -395,10 +396,20 @@
             visualizationPanel.Size = new Size(1300, 480);
             visualizationPanel.TabIndex = 13;
             // 
+            // dbSection
+            // 
+            dbSection.BackColor = Color.FromArgb(9, 8, 23);
+            dbSection.Location = new Point(27, 1440);
+            dbSection.Margin = new Padding(3, 5, 3, 5);
+            dbSection.Name = "dbSection";
+            dbSection.Size = new Size(1300, 760);
+            dbSection.TabIndex = 14;
+            // 
             // LightingDashboardUserControl
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoScroll = true;
             BackColor = Color.FromArgb(9, 8, 23);
             Controls.Add(pnlTitleIcon);
             Controls.Add(lblTitle);
@@ -414,6 +425,7 @@
             Controls.Add(quickActions);
             Controls.Add(systemOverview);
             Controls.Add(visualizationPanel);
+            Controls.Add(dbSection);
             Margin = new Padding(3, 4, 3, 4);
             Name = "LightingDashboardUserControl";
             Size = new Size(1603, 1450);
@@ -456,6 +468,7 @@
         private WinFormsApp2.UserControls.QuickActionsUserControl quickActions;
         private WinFormsApp2.UserControls.SystemOverviewUserControl systemOverview;
         private WinFormsApp2.UserControls.LightingVisualizationControl visualizationPanel;
+        private WinFormsApp2.UserControls.LightingDatabaseSectionControl dbSection;
         private System.Windows.Forms.Timer timerClock;
     }
 }
